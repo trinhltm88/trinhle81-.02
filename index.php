@@ -17,7 +17,8 @@ if ($search) {
     $stmt = $pdo->prepare("SELECT * FROM products WHERE season = ?");
     $stmt->execute([$season]);
 } elseif ($category) {
-    $stmt = $pdo->prepare("SELECT * FROM products WHERE category = ?");
+    $stmt = $pdo->prepare("SELECT * FROM produc
+    ts WHERE category = ?");
     $stmt->execute([$category]);
 } else {
     $stmt = $pdo->prepare("SELECT * FROM products ORDER BY id DESC LIMIT 12");
