@@ -1,0 +1,135 @@
+/* assets/css/header.css */
+.top-banner {
+    background-color: #c8102e; /* CANIFA red */
+    color: white;
+    text-align: center;
+    padding: 8px 0;
+    font-weight: bold;
+    font-size: 0.95em;
+    letter-spacing: 0.5px;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    background: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.logo a {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.logo a:hover {
+    transform: scale(1.05);
+}
+
+.logo img {
+    height: 42px;
+}
+
+.search-bar form {
+    display: flex;
+}
+
+.search-bar input {
+    padding: 9px 16px;
+    border: 1px solid #ddd;
+    border-radius: 20px 0 0 20px;
+    width: 220px;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-bar input:focus {
+    border-color: #c8102e;
+}
+
+.search-bar button {
+    background: #f5f5f5;
+    border: 1px solid #ddd;
+    border-left: none;
+    padding: 9px 14px;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.search-bar button:hover {
+    background: #e0e0e0;
+}
+
+.user-actions {
+    display: flex;
+    gap: 22px;
+    align-items: center;
+    font-weight: 600;
+}
+
+.user-actions a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #2d3748;
+    font-size: 15px;
+}
+
+/* Navigation Menu */
+nav {
+    background: #2d3748;
+    margin-top: 12px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 0;
+    margin: 0;
+}
+
+nav li a {
+    color: white;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+    transition: background 0.2s;
+}
+
+nav li a:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .search-bar input {
+        width: 180px;
+    }
+
+    .user-actions {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    nav ul {
+        gap: 6px;
+    }
+
+    nav li a {
+        padding: 5px 10px;
+        font-size: 13px;
+    }
+}
